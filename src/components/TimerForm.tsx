@@ -35,7 +35,7 @@ export default function TimerForm() {
 
       <div>
         <label htmlFor="name" className="text-sm">
-          Duration
+          Duration (secs)
         </label>
         <Input
           type="number"
