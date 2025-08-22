@@ -1,3 +1,9 @@
+import Timer from "@/components/Timer";
+
 export default function App() {
-  return <div>App</div>;
+  return (
+    <main className="p-8">
+      <Timer />
+    </main>
+  );
 }
